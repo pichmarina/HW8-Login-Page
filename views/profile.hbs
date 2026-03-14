@@ -1,0 +1,43 @@
+<div class="profile-shell">
+
+    <nav class="top-bar">
+        <div class="top-bar-brand">
+            <span class="logo-mark">⬡</span>
+            <span>Campus Portal</span>
+        </div>
+        <div class="top-bar-actions">
+            <a href="/toggle-theme" class="btn btn-ghost">◑ Toggle Theme</a>
+            <a href="/logout" class="btn btn-outline">Sign Out</a>
+        </div>
+    </nav>
+
+    <main class="profile-content">
+
+        <header class="profile-header">
+            <div class="avatar">{{fullName.[0]}}</div>
+            <div class="profile-title">
+                <h1>{{fullName}}</h1>
+                <p class="username-badge">@{{username}}</p>
+            </div>
+        </header>
+
+        <section class="profile-card">
+            <div class="profile-field">
+                <span class="field-label">Full Name</span>
+                <span class="field-value">{{fullName}}</span>
+            </div>
+            <div class="divider"></div>
+            <div class="profile-field">
+                <span class="field-label">Email</span>
+                <span class="field-value">{{email}}</span>
+            </div>
+            <div class="divider"></div>
+            <div class="profile-field">
+                <span class="field-label">Bio</span>
+                <span class="field-value bio-text">{{bio}}</span>
+            </div>
+        </section>
+
+    </main>
+
+</div>
